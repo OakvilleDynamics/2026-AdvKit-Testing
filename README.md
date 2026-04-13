@@ -22,6 +22,7 @@ Testing repository to get a working swerve drive and vision to work together coh
 - AdvantageKit TalonFX Swerve Template base for the drivetrain (needs to be adapted to other motor controllers and reflect real robot)
 - Added AdvantageKit Vision Template hardware for the vision specific tracking and pose estimation (needs to be adapted to real robot placements of cameras)
 - Swerve Calibration AdvantageScope layout already included
+- Advanced simulation with MapleSim for realtime physics of fuel and drivetrain.
 
 ## Requirements
 
